@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI on bad data fails quietly first | DataTrust.Berlin</title>
+    <link rel="stylesheet" href="../styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">DataTrust.Berlin</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html#pilot">Free pilot</a>
+        <a href="../demo.html">Demo</a>
+        <a href="../index.html#articles">Articles</a>
+      </nav>
+      <a class="cta" href="mailto:shikhar@datatrust.berlin?subject=Data%20Pain%20call">Book a 20-minute call</a>
+    </header>
+
+    <article class="article">
+      <p class="kicker">AI readiness</p>
+      <h1>AI on bad data fails quietly first.</h1>
+      <p>Most teams notice the visible AI failure: a wrong summary, a bad recommendation, a support answer that makes no sense. The harder failure comes earlier. The model gives a plausible answer based on a record no one trusts, and the team cannot trace whether the fault lives in the model, the data, or the process around both.</p>
+      <p>That is why model choice is a late question. The first question is simpler: when the AI output is wrong, who knows what to do?</p>
+
+      <h2>The failure pattern</h2>
+      <p>A startup adds AI to sales, support, product analytics, or finance. The first demos look good because the examples are curated. Then the workflow touches ordinary records: duplicate accounts, inconsistent tags, missing fields, old definitions, unowned spreadsheets. The AI does not know these are politically contested or operationally stale. It treats them as facts.</p>
+      <p>People then lose confidence in the AI, but the AI was not the original source of the problem. It only made the trust break harder to ignore.</p>
+
+      <h2>The three readiness conditions</h2>
+      <p>Before a company deploys AI on operational data, three conditions should hold.</p>
+      <ol>
+        <li>The data is accurate enough that errors can be traced back to data quality, not guessed as model failure.</li>
+        <li>A named human is accountable for output quality in the domain where AI is used.</li>
+        <li>The company has a written process for what happens when an AI output is wrong.</li>
+      </ol>
+      <p>If one of these is missing, the company has an AI governance problem. It may look like a data quality problem or a tooling problem, but the durable fix sits in ownership.</p>
+
+      <h2>The practical first move</h2>
+      <p>Pick one data flow. CRM handoff, support tagging, billing, product events, or a data source feeding a customer-facing AI feature. Map where trust breaks. Name who owns each step. Estimate the cost of rework, delay, and wrong decisions. Then fix one governance gap before buying another tool.</p>
+      <p>That is the DataTrust.Berlin pilot. It is small because small is harder to hide from.</p>
+    </article>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Data Pain Demo | DataTrust.Berlin</title>
+    <meta name="description" content="A simple calculator that estimates the visible cost of bad data and AI readiness risk.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">DataTrust.Berlin</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html#pilot">Free pilot</a>
+        <a href="index.html#method">Method</a>
+        <a href="index.html#articles">Articles</a>
+      </nav>
+      <a class="cta" href="mailto:shikhar@datatrust.berlin?subject=Data%20Pain%20call">Book a 20-minute call</a>
+    </header>
+
+    <main class="demo-page">
+      <div class="section-head">
+        <h1>Data pain calculator</h1>
+        <p>Use this on a discovery call. Ask the prospect to challenge every assumption. The conversation matters more than the estimate.</p>
+      </div>
+
+      <section class="calculator" aria-label="Data pain calculator">
+        <div class="panel">
+          <label>
+            People touching the data: <span id="peopleValue">22</span>
+            <input id="people" type="range" min="4" max="80" value="22">
+          </label>
+          <label>
+            Cleanup hours per person each week: <span id="hoursValue">4</span>
+            <input id="hours" type="range" min="1" max="12" value="4">
+          </label>
+          <label>
+            Fully loaded hourly cost: <span id="costValue">EUR 65</span>
+            <input id="cost" type="range" min="35" max="140" value="65">
+          </label>
+          <label>
+            Duplicate or inaccurate records: <span id="duplicateRateValue">31%</span>
+            <input id="duplicateRate" type="range" min="5" max="55" value="31">
+          </label>
+          <label>
+            Monthly AI-assisted decisions using this data: <span id="aiDecisionsValue">900</span>
+            <input id="aiDecisions" type="range" min="0" max="5000" step="100" value="900">
+          </label>
+        </div>
+
+        <div class="panel">
+          <div class="demo-readout">
+            <div><span>Monthly drag</span><b id="monthlyCost">EUR 0</b></div>
+            <div><span>Annualized drag</span><b id="annualCost">EUR 0</b></div>
+            <div><span>AI readiness</span><b id="readiness">Blocked</b></div>
+          </div>
+          <h2>What the pilot would inspect</h2>
+          <table class="sample-table">
+            <thead>
+              <tr>
+                <th>Trust signal</th>
+                <th>Question</th>
+                <th>Risk</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Duplicate account records</td>
+                <td>Who decides which record survives?</td>
+                <td class="risk">High</td>
+              </tr>
+              <tr>
+                <td>Metric definition drift</td>
+                <td>Where is the accepted definition written?</td>
+                <td class="risk">Medium</td>
+              </tr>
+              <tr>
+                <td>AI output correction</td>
+                <td>Who catches and fixes a wrong answer?</td>
+                <td class="risk">High</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="button-row">
+            <a class="cta" href="mailto:shikhar@datatrust.berlin?subject=Free%20DataTrust%20pilot">Use this for our pilot</a>
+            <a class="secondary" href="index.html">Back to site</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

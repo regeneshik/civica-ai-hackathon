@@ -1,0 +1,10 @@
+{
+  "name": "datatrust-berlin-launch-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build:deck": "node deck/build-datatrust-deck.mjs"
+  }
+}
